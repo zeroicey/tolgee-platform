@@ -7,6 +7,7 @@ This file lists the state on 2026-12-13. Tolgee is the source of truth for the t
 
 ## Not done yet
 
+- Change the English text of `settings_notifications_new_keys_description` to "New keys added to your projects".
 - Create `summary_filter_indicator_translations_to_check` and `summary_filter_indicator_suggestions` in Tolgee.
 - Machine translation of `summary_email_is_off` and `invalid_time_zone`: the API key lacks the `translations.batch-machine` permission.
 - Descriptions for the older keys.
@@ -48,7 +49,7 @@ This file lists the state on 2026-12-13. Tolgee is the source of truth for the t
 | `settings_notifications_mentions_and_replies_description` | Mentions and replies in your threads |
 | `settings_notifications_my_work_languages_hint` | Covers the languages you can translate. You can change them for each project below. |
 | `settings_notifications_new_keys` | New keys |
-| `settings_notifications_new_keys_description` | Keys waiting for translation in your languages |
+| `settings_notifications_new_keys_description` | New keys added to your projects |
 | `settings_notifications_off_globally` | Off in global settings |
 | `settings_notifications_project_counts` | In-App {inApp} · Email {email} |
 | `settings_notifications_project_dialog_cancel` | Cancel |
