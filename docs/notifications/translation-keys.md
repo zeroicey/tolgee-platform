@@ -7,6 +7,7 @@ This file lists the state on 2026-12-13. Tolgee is the source of truth for the t
 
 ## Not done yet
 
+- Create `summary_filter_indicator_translations_to_check` and `summary_filter_indicator_suggestions` in Tolgee.
 - Machine translation of `summary_email_is_off` and `invalid_time_zone`: the API key lacks the `translations.batch-machine` permission.
 - Descriptions for the older keys.
 - Remove the `draft: work-notifications` tag when the feature is released.
@@ -77,7 +78,9 @@ This file lists the state on 2026-12-13. Tolgee is the source of truth for the t
 | `settings_notifications_translations_to_check_description` | Outdated, not reviewed, with QA issues or a low AI score |
 | `summary_email_is_off` | Pick how often the summary email is sent before you turn this email on. |
 | `summary_filter_indicator_new_keys` | New keys from your summary email |
+| `summary_filter_indicator_suggestions` | Suggestions to decide from your summary email |
 | `summary_filter_indicator_title` | Summary email |
+| `summary_filter_indicator_translations_to_check` | Strings to check from your summary email |
 | `user_profile_time_zone` | Time zone |
 
 ## Keys the code no longer uses
